@@ -1,7 +1,7 @@
 # Welcome to the FTC-18693-Programs wiki! This is where we store all of our hardware mappings
 
 ## Motors
-### Port. Motor
+### Port : Motor
 * 0 : Left Drive
 * 1 : Right Drive
 * 2 : Left Shooter
